@@ -1,0 +1,4 @@
+interface:
+  display_name: "PCB 设计到打板"
+  short_description: "按电路功能组合设计和投样检查，保留验证证据并精简交付文件"
+  default_prompt: "使用 $pcb-design-to-fab 按工程实际功能选择专项检查，记录验证结果并仅交付本次需要的文件。"
